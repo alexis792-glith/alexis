@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para ti</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #ffdde1 0%, #ee9ca7 100%);
+      font-family: 'Poppins', sans-serif;
+      padding: 20px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      padding: 48px 36px;
+      border-radius: 24px;
+      box-shadow: 0 15px 35px rgba(214, 75, 108, 0.2);
+      text-align: center;
+      max-width: 400px;
+      width: 100%;
+      border: 1px solid rgba(255, 255, 255, 0.6);
+      animation: fadeIn 0.8s ease-out;
+    }
+
+    .heart-icon {
+      font-size: 40px;
+      margin-bottom: 16px;
+      display: inline-block;
+      animation: heartbeat 1.5s infinite;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      color: #881337;
+      font-size: 28px;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+
+    p {
+      color: #9f1239;
+      font-size: 15px;
+      font-weight: 300;
+      margin-bottom: 32px;
+      line-height: 1.5;
+    }
+
+    .btn-romantico {
+      display: inline-block;
+      padding: 14px 32px;
+      font-size: 16px;
+      font-weight: 500;
+      color: #ffffff;
+      background: linear-gradient(45deg, #e11d48, #fb7185);
+      text-decoration: none;
+      border-radius: 50px;
+      box-shadow: 0 8px 20px rgba(225, 29, 72, 0.35);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-romantico:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 25px rgba(225, 29, 72, 0.45);
+    }
+
+    .btn-romantico:active {
+      transform: translateY(1px);
+    }
+
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.12); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="heart-icon">💌</div>
+    <h1>Tengo algo para ti</h1>
+    <p>Un pequeño detalle hecho especialmente para sacarte una sonrisa.</p>
+    <a href="mensaje.html" class="btn-romantico">Abrir mensaje</a>
+  </div>
+
+</body>
+</html>
